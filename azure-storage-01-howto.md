@@ -1,5 +1,5 @@
 # How to use azure storage
-1. Create Storage Account
+1. Create Storage Account - name must be unique 
 2. Create Container
 3. Objects are created in Container 
 
