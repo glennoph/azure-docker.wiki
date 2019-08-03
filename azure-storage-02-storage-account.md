@@ -14,4 +14,4 @@
 * Public Access level 
   * private/...
 
-* upload files to container in storage account
+* upload/download files to container in storage account
