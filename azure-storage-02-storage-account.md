@@ -4,7 +4,14 @@
 * select Resource Group (new/existing)
 
 ## Services
-* Blog
+* Blob <<
 * Files
 * Tables
 * Queues
+
+## Container 
+* Name 
+* Public Access level 
+  * private/...
+
+* upload files to container in storage account
