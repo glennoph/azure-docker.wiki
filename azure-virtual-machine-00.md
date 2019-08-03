@@ -9,6 +9,7 @@
 
 # Virtual Machine - Settings
 * Name
+* vm type
 * Disk type
 * uid/pw
 * subscription
