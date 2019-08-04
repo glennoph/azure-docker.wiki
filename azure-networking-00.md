@@ -12,7 +12,8 @@
 - restrict access via public ip
 ### NSG Rules
 - inbound/outbound rules
-- each rule has src ip and src port; dest ip and dest port
-
+- each rule has:  src ip and src port; dest ip and dest port
+- priority (higher prty overrides lower prty)
+- allow or deny 
 
 
