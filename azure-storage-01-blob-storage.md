@@ -2,6 +2,7 @@
 1. Create Storage Account - name must be unique 
 2. Create Container - all objects must be in container
 3. Objects in Container 
+1. Blob service endpoint allows access to blob via https/http
 
 # Types
 * Block blobs - text or binary data
