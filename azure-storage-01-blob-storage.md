@@ -11,7 +11,7 @@
 # Storage account options
 * General purpose v2
   * hot or cool tier (cost)
-* gen purpose v1 (older)
+* Gen purpose v1 (older)
 * Blob storage accounts 
   * only for block blobs
 
