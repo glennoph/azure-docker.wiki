@@ -1,8 +1,8 @@
 # blob storage
-to store files or log files (append)
+* to store files or log files (append)
 * access objects via http or https
 # table storage 
-structured nosql data, no schema, flexible
+structured nosql data, no schema, flexible data 
 # queue storage
 sending messages from/to applications
 # sql database
