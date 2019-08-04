@@ -13,7 +13,7 @@
 ### NSG Rules
 - inbound/outbound rules
 - each rule has:  src ip and src port; dest ip and dest port
-- priority (higher prty overrides lower prty)
+- priority (higher prty overrides lower prty) - lower prty numbers have higher prty
 - allow or deny 
 
 
