@@ -2,6 +2,6 @@
 
 * Virtual network
 * Subnet - traffic allowed between subnets
-* IP Address
+* IP Address - vm assigned private ip
 
 ## cidr block
