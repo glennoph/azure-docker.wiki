@@ -7,7 +7,11 @@ structured nosql data, no schema, flexible data
 sending messages from/to applications
 # sql database
  database on azure, define configuration/settings in azure, managed by azure (backups)
-# azure cosmos db
-multi model db aka DocumentDB
+# azure cosmos db - aka DocumentDB
+* multi model db 
 * via Table api
+## CosmosDB api
+## MongoDB api
+## Graph api
+
 
