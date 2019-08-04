@@ -5,3 +5,14 @@
 * IP Address - vm assigned private ip & public ip
 
 ## cidr block
+
+## Network Security Group - NSG
+- rules to allow or deny access to vm
+- subnets in same virt network can communicate
+- restrict access via public ip
+### NSG Rules
+- inbound/outbound rules
+- each rule has src ip and src port; dest ip and dest port
+
+
+
