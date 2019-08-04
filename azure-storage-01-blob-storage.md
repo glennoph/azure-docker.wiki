@@ -2,7 +2,9 @@
 1. Create Storage Account - name must be unique 
 2. Create Container - all objects must be in container
 3. Objects in Container 
+   - container Access policy defines access to objects in container
 1. Blob service endpoint allows access to blob via https/http
+   - ex: `https://storageaccountid.blob.core.windows.net/containerid/blobfilename`
 
 # Types
 * Block blobs - text or binary data
